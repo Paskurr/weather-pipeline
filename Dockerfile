@@ -1,0 +1,2 @@
+FROM apache/airflow:3.0.6
+RUN pip install --no-cache-dir requests pandas psycopg2-binary

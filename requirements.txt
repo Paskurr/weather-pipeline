@@ -1,0 +1,8 @@
+requests
+pandas
+sqlalchemy
+psycopg2-binary
+scikit-learn
+mlflow
+pytest
+ruff
