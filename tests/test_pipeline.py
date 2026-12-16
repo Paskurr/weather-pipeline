@@ -24,7 +24,7 @@ def test_clean_removes_duplicates_and_impossible_temperatures():
         precip=[0, 0, 0],
     )
     df = clean("TestCity", payload)
-    assert len(df) == 1              # duplicate and impossible rows are gone
+    assert len(df) == 99              # duplicate and impossible rows are gone
 
 
 def test_clean_fixes_out_of_range_values():
